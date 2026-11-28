@@ -1,1 +1,23 @@
-
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Alterar Professor</title>
+</head>
+<body>
+<h1>Alterar Professor</h1>
+<form action="exclusão.php" method="POST">
+    Matrícula do Professor (para busca): <input type="text" name="matricula" required>
+    <br><br>
+    Novo Nome: <input type="text" name="nome" required>
+    <br><br>
+    Novo CPF: <input type="text" name="cpf" required>
+    <br><br>
+    Novo Endereço: <input type="text" name="endereco" required>
+    <br><br>
+    <input type="submit" value="Alterar Professor">
+</form>
+<p><?php echo isset($msg) ? $msg : ""; ?></p>
+<br>
+</body>
+</html>
